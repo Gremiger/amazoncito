@@ -37,6 +37,14 @@ test("ofertas: tarjetas de producto con precio de oferta", () => {
   assert.deepEqual(r.price, { amount: 99.99, currency: "USD" });
 });
 
+test("zona de envío gratis: grilla y carrusel con el ASIN en el id", () => {
+  const cards = findCards(loadFixture("free-shipping-zone-ars.html"));
+  assert.ok(cards.some((c) => c.id.startsWith("carouselElement-")));
+  const card = cards.find((c) => c.id === "gridElement-B0C1C1TDZC");
+  assert.deepEqual(parseListingCard(card), { asin: "B0C1C1TDZC", price: { amount: 27683.64, currency: "ARS" }, freeEligible: false });
+  assert.match(priceAnchor(card).className, /_priceRow_/); // la fila es flex: el badge va después, no adentro
+});
+
 test("priceAnchor: elemento de precio dentro de la tarjeta", () => {
   const card = findCards(loadFixture("bestsellers-usd.html"))[0];
   const anchor = priceAnchor(card);

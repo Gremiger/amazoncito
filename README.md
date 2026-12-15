@@ -9,7 +9,7 @@ de verdad traer cada producto a Argentina, sin tener que abrirlo uno por uno.
 
 ## Qué hace
 
-- **Total a Argentina** en cada producto (búsquedas, más vendidos, ofertas y la ficha): precio +
+- **Total a Argentina** en cada producto (búsquedas, más vendidos, ofertas, zona de envío gratis y la ficha): precio +
   envío AmazonGlobal + cargos de importación estimados por Amazon.
 - **En pesos**, de dos formas: pagando con dólares propios (MEP) y pagando en pesos con
   percepciones (Ganancias 30 % + Ingresos Brutos de tu provincia).

@@ -17,7 +17,7 @@ Español (Latinoamérica)
 ¿Cuánto te sale *de verdad* traer algo de Amazon a Argentina? Amazoncito te lo muestra sin abrir
 cada producto.
 
-**En cada producto (búsquedas, más vendidos, ofertas y la ficha):**
+**En cada producto (búsquedas, más vendidos, ofertas, zona de envío gratis y la ficha):**
 • Total a Argentina: precio + envío AmazonGlobal + cargos de importación estimados por Amazon.
 • En pesos con dólares propios (MEP) y pagando en pesos con percepciones (Ganancias + Ingresos Brutos
   configurables).
