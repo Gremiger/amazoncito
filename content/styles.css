@@ -18,3 +18,5 @@
 .amzar-sort:disabled { cursor: progress; color: #565959; }
 .amzar-update { background: #eaf4fc; border: 1px solid #74acdf; border-radius: 8px; padding: 6px 10px; margin: 8px 0; font-size: 13px; }
 .amzar-update a { color: #007185; }
+/* Zona de envío gratis: Amazon fija la altura del carrusel y el badge dejaría el botón de compra cortado. */
+.a-carousel-viewport:has([id^="carouselElement-"] [data-amzar-badge]) { height: auto !important; }

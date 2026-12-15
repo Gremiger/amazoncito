@@ -27,7 +27,7 @@ import { loadFixture } from "./helpers.js";
 import { findCards } from "../lib/parse.js";
 import { slotsFor } from "../lib/sort.js";
 
-for (const fx of ["search-usd.html", "bestsellers-usd.html", "deals-usd.html"]) {
+for (const fx of ["search-usd.html", "bestsellers-usd.html", "deals-usd.html", "free-shipping-zone-ars.html"]) {
   test(`slotsFor (${fx}): un lugar por tarjeta, con padres de la misma forma`, () => {
     const doc = loadFixture(fx);
     const cards = findCards(doc);

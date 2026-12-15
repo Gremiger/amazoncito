@@ -6,8 +6,8 @@ import { getSettings, setSetting, onSettingsChange, getRates, withAmazonRate, ge
 import { renderUpdateBanner } from "./update-banner.js";
 import { pageCurrency, toPageCurrency } from "../lib/currency.js";
 
-// Contenedor visible de la tarjeta en grillas que la envuelven (más vendidos, ofertas).
-const cellOf = (card) => card.closest('#gridItemRoot, [class*="GridItem-module__container"]') ?? card;
+// Contenedor visible de la tarjeta en grillas que la envuelven (más vendidos, ofertas, envío gratis).
+const cellOf = (card) => card.closest('#gridItemRoot, [class*="GridItem-module__container"], [id^="gridCell-"]') ?? card;
 
 export default async function runListing() {
   const settings = await getSettings();
